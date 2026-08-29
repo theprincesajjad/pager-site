@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pager — Your Mac agent in your pocket</title>
+  <meta name="description" content="Talk to the coding agent on your own Mac from your iPhone. Pair once. Pay $0.99. No account.">
+  <meta name="theme-color" content="#050508">
+  <meta property="og:title" content="Pager">
+  <meta property="og:description" content="The phone is the UI. The Mac does the work.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="og.svg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Pager">
+  <meta name="twitter:description" content="The phone is the UI. The Mac does the work.">
+  <meta name="twitter:image" content="og.svg">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="frame" aria-hidden="true"></div>
+
+  <header class="wrap site-header">
+    <a class="brand" href="index.html">
+      <svg viewBox="0 0 64 64" aria-hidden="true">
+        <rect x="3.5" y="3.5" width="57" height="57" rx="13" fill="#050508" stroke="#F4F1EA" stroke-width="2.2"/>
+        <text x="32" y="44" text-anchor="middle" fill="#F4F1EA" font-family="ui-serif, Georgia, serif" font-size="34" font-weight="500">P</text>
+      </svg>
+      <span class="wm">Pager</span>
+    </a>
+    <nav class="nav" aria-label="Site">
+      <a href="#app-store">App Store</a>
+      <a href="support.html">Support</a>
+      <a href="privacy.html">Privacy</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="wrap hero">
+      <div class="hero-copy">
+        <p class="kicker rise d1">iPhone utility · $0.99</p>
+        <h1 class="lede rise d2">The phone is the UI.<br>The Mac does the work.</h1>
+        <div class="hero-actions rise d3">
+          <a class="cta" id="app-store" href="#app-store">Get it on the App Store — $0.99</a>
+          <span class="pay-once">Pay once.</span>
+        </div>
+      </div>
+
+      <div class="hero-stage rise d4" aria-hidden="true">
+        <div class="device">
+          <div class="device-screen">
+            <div class="device-status">
+              <span>9:41</span>
+              <span>●●●●</span>
+            </div>
+            <div class="device-nav">
+              <span class="wm">Pager</span>
+            </div>
+            <div class="device-body">
+              <div class="device-live">
+                <span class="dot"></span>
+                <span>mac · ready</span>
+              </div>
+              <p class="device-section">Sessions</p>
+              <div class="device-new"><span class="caret">›</span> New session</div>
+              <div class="row">
+                <div class="row-top">
+                  <span class="row-title">Fix the pair page copy</span>
+                  <span class="row-time">2m</span>
+                </div>
+                <p class="row-snip">Scan the QR, then talk from the couch.</p>
+                <div class="row-meta">
+                  <span>~/work</span>
+                  <span>14</span>
+                  <span class="pill">open</span>
+                </div>
+              </div>
+              <div class="row">
+                <div class="row-top">
+                  <span class="row-title">Ship the landing</span>
+                  <span class="row-time">1h</span>
+                </div>
+                <p class="row-snip">Hold-to-talk draft is in the composer.</p>
+                <div class="row-meta">
+                  <span>~/work</span>
+                  <span>6</span>
+                  <span class="pill wait">live</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="island">
+          <div class="island-k">Pager</div>
+          <div class="island-t">Ship the landing</div>
+          <div class="island-d">Turn finished · tap to open</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap req" aria-labelledby="req-title">
+      <div class="req-head">
+        <p class="kicker" id="req-title">Required</p>
+        <p class="req-note">Pager is a remote for the agent on your Mac. It is not a cloud chat.</p>
+      </div>
+      <ol class="req-list">
+        <li>
+          <span class="idx">01</span>
+          <div>
+            <strong>Mac awake</strong>
+            <span>Asleep means unreachable. Leave it on.</span>
+          </div>
+        </li>
+        <li>
+          <span class="idx">02</span>
+          <div>
+            <strong>Official agent server</strong>
+            <span>The vendor CLI, signed in, serving on that Mac.</span>
+          </div>
+        </li>
+        <li>
+          <span class="idx">03</span>
+          <div>
+            <strong>Tailscale on both</strong>
+            <span>Same account on the Mac and the iPhone.</span>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <section class="wrap section" aria-labelledby="beats-title">
+      <p class="kicker">What it does</p>
+      <h2 id="beats-title">Three beats.</h2>
+      <div class="beats">
+        <article class="beat">
+          <p class="kicker">01</p>
+          <h3>Chat</h3>
+          <p>Type a prompt. Tools and files run on the Mac. You read the turn on the phone.</p>
+        </article>
+        <article class="beat">
+          <p class="kicker">02</p>
+          <h3>Hold-to-talk</h3>
+          <p>Hold the mic. Speak. Release. The words land in the composer. Not a live call.</p>
+        </article>
+        <article class="beat">
+          <p class="kicker">03</p>
+          <h3>Live Activity</h3>
+          <p>When a turn finishes, the lock screen says so. Open the result from there.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap section" aria-labelledby="pair-title">
+      <p class="kicker">Pair once</p>
+      <h2 id="pair-title">Three steps, then it reconnects.</h2>
+      <ol class="steps">
+        <li>
+          <div>
+            <h3>Run setup on the Mac</h3>
+            <p>The Pager setup script starts the official agent server and prints a pair page.</p>
+          </div>
+        </li>
+        <li>
+          <div>
+            <h3>Open the page or scan the QR</h3>
+            <p>On the iPhone, Tailscale on. Safari opens the pair page. Or point the camera at the QR.</p>
+          </div>
+        </li>
+        <li>
+          <div>
+            <h3>Talk</h3>
+            <p>Later launches reconnect by themselves. Keep the Mac awake.</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <section class="wrap privacy" aria-labelledby="privacy-title">
+      <div class="privacy-grid">
+        <div>
+          <p class="kicker">Privacy</p>
+          <h2 id="privacy-title">No account. No Pager servers.</h2>
+          <p>The pairing secret lives in the iPhone Keychain. Traffic goes to your Mac. Unpair deletes the secret.</p>
+        </div>
+        <ul>
+          <li>No account. Pay once in the App Store.</li>
+          <li>Prompts, files, and optional voice go to your Mac.</li>
+          <li>Camera is for the QR. Mic is while you hold to talk.</li>
+          <li>No tracking. No ads. No analytics.</li>
+        </ul>
+      </div>
+      <p class="disclaimer">Pager is not affiliated with xAI or Tailscale. The agent on your Mac may send content to its own AI provider — that is that provider’s policy, not Pager’s.</p>
+    </section>
+  </main>
+
+  <footer class="wrap site-footer">
+    <div class="colophon">
+      <span>Pager / 00.99 / utility</span>
+      <nav aria-label="Footer">
+        <a href="#app-store">App Store</a>
+        <a href="support.html">Support</a>
+        <a href="privacy.html">Privacy</a>
+      </nav>
+    </div>
+    <p class="legal">Pager is not affiliated with xAI or Tailscale. Contact <a href="mailto:pager@marcadot.ca">pager@marcadot.ca</a>.</p>
+  </footer>
+</body>
+</html>

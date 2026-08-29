@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy — Pager</title>
+  <meta name="description" content="Pager holds no backend. The pairing secret stays on your iPhone. Traffic goes to your Mac.">
+  <meta name="theme-color" content="#050508">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="frame" aria-hidden="true"></div>
+
+  <header class="wrap site-header">
+    <a class="brand" href="index.html">
+      <svg viewBox="0 0 64 64" aria-hidden="true">
+        <rect x="3.5" y="3.5" width="57" height="57" rx="13" fill="#050508" stroke="#F4F1EA" stroke-width="2.2"/>
+        <text x="32" y="44" text-anchor="middle" fill="#F4F1EA" font-family="ui-serif, Georgia, serif" font-size="34" font-weight="500">P</text>
+      </svg>
+      <span class="wm">Pager</span>
+    </a>
+    <nav class="nav" aria-label="Site">
+      <a href="index.html#app-store">App Store</a>
+      <a href="support.html">Support</a>
+      <a href="privacy.html" aria-current="page">Privacy</a>
+    </nav>
+  </header>
+
+  <main id="main" class="wrap page">
+    <p class="kicker">Policy · August 2026</p>
+    <h1>Privacy</h1>
+    <p class="deck">Pager is a client on your iPhone. There is no Pager backend, no account, and no analytics.</p>
+
+    <h2>Who holds what</h2>
+    <p>The developer does not run a server for this app and does not receive your prompts, files, voice, or pairing secret.</p>
+    <p>The pairing secret is stored in the iPhone Keychain. The same secret lives on your Mac in a local file the setup script writes. Traffic after pairing goes to <strong>your</strong> Mac over your Tailscale network.</p>
+
+    <h2>What leaves the phone</h2>
+    <p>Prompts you type, files you attach, and optional hold-to-talk audio go to the agent running on your Mac. That agent may send content to its own AI provider under that provider’s terms. Pager does not sit in the middle and does not keep a copy.</p>
+
+    <h2>Unpair</h2>
+    <p>Forget this Mac deletes the pairing secret from the iPhone Keychain. The app then has nothing to connect with.</p>
+
+    <h2>Camera and microphone</h2>
+    <p>The camera is used only to scan the pairing QR from your Mac. The microphone is used only while you hold to talk. Speech is turned into a prompt for the agent on your Mac. Neither is used for advertising or identification.</p>
+
+    <h2>What is not collected</h2>
+    <p>No tracking. No ads. No analytics. No crash reports sold to anyone. No identifiers shipped to the developer. Apple may process the App Store purchase under Apple’s own privacy policy.</p>
+
+    <h2>Not affiliated</h2>
+    <p>Pager is not affiliated with, endorsed by, or an official product of xAI or Tailscale.</p>
+
+    <h2>Contact</h2>
+    <p>Questions: <a href="mailto:pager@marcadot.ca">pager@marcadot.ca</a>.</p>
+  </main>
+
+  <footer class="wrap site-footer">
+    <div class="colophon">
+      <span>Pager / 00.99 / utility</span>
+      <nav aria-label="Footer">
+        <a href="index.html#app-store">App Store</a>
+        <a href="support.html">Support</a>
+        <a href="privacy.html" aria-current="page">Privacy</a>
+      </nav>
+    </div>
+    <p class="legal">Pager is not affiliated with xAI or Tailscale. Contact <a href="mailto:pager@marcadot.ca">pager@marcadot.ca</a>.</p>
+  </footer>
+</body>
+</html>

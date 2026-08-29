@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Support — Pager</title>
+  <meta name="description" content="Set up Pager: Tailscale on both devices, official agent server on the Mac, pair once, then talk.">
+  <meta name="theme-color" content="#050508">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="frame" aria-hidden="true"></div>
+
+  <header class="wrap site-header">
+    <a class="brand" href="index.html">
+      <svg viewBox="0 0 64 64" aria-hidden="true">
+        <rect x="3.5" y="3.5" width="57" height="57" rx="13" fill="#050508" stroke="#F4F1EA" stroke-width="2.2"/>
+        <text x="32" y="44" text-anchor="middle" fill="#F4F1EA" font-family="ui-serif, Georgia, serif" font-size="34" font-weight="500">P</text>
+      </svg>
+      <span class="wm">Pager</span>
+    </a>
+    <nav class="nav" aria-label="Site">
+      <a href="index.html#app-store">App Store</a>
+      <a href="support.html" aria-current="page">Support</a>
+      <a href="privacy.html">Privacy</a>
+    </nav>
+  </header>
+
+  <main id="main" class="wrap page">
+    <p class="kicker">Setup</p>
+    <h1>Get Pager talking to your Mac</h1>
+    <p class="deck">Five steps. The Mac must stay awake after that.</p>
+
+    <h2>1. Tailscale on both devices</h2>
+    <p>Install Tailscale on the Mac and the iPhone. Sign in with the <strong>same account</strong>. Leave Tailscale on.</p>
+
+    <h2>2. Official agent CLI on the Mac</h2>
+    <p>Install the official agent CLI from the vendor. Sign in on the Mac. Pager does not replace that login. It talks to the server that CLI starts.</p>
+
+    <h2>3. Run the Pager setup</h2>
+    <p>On the Mac, run the Pager setup script from the project. It writes a local pairing secret, starts the official agent server, and prints a pair page.</p>
+    <code class="terminal">./scripts/bootstrap-mac.sh</code>
+    <p>That script writes a local pairing secret, starts the official agent server, and prints a pair page with a QR. There is no pipe-to-bash installer.</p>
+
+    <h2>4. Open the pair page or scan the QR</h2>
+    <p>On the iPhone, Tailscale still on. Open the pair page the setup script printed, or scan the QR with Pager. The secret lands in the iPhone Keychain. You should not have to type it.</p>
+
+    <h2>5. Talk</h2>
+    <p>Start a session. Type, or hold the mic to dictate into the composer. Later launches reconnect by themselves. Keep the Mac awake.</p>
+
+    <h2>If it will not connect</h2>
+    <ul class="trouble">
+      <li>
+        <strong>Mac asleep</strong>
+        Wake it. Asleep is unreachable. Plug it in and stop it sleeping if you plan to leave the room.
+      </li>
+      <li>
+        <strong>Tailscale off</strong>
+        Turn Tailscale on on the Mac and the iPhone. Same account.
+      </li>
+      <li>
+        <strong>Wrong tailnet</strong>
+        Both devices must be on the same Tailscale account / tailnet. A guest or second login will not see the pair page.
+      </li>
+      <li>
+        <strong>Serve not running</strong>
+        Run the Pager setup script again on the Mac. Wait until it prints the pair page, then retry from the phone.
+      </li>
+    </ul>
+
+    <h2>Advanced</h2>
+    <p>The pair page is HTTP on port <strong>2420</strong> at your Mac’s Tailscale IPv4, for example <code>http://100.x.x.x:2420/</code>. Open it only on the iPhone with Tailscale on. Do not expose that page to the public internet.</p>
+
+    <h2>Still stuck</h2>
+    <p><a href="mailto:pager@marcadot.ca">pager@marcadot.ca</a></p>
+  </main>
+
+  <footer class="wrap site-footer">
+    <div class="colophon">
+      <span>Pager / 00.99 / utility</span>
+      <nav aria-label="Footer">
+        <a href="index.html#app-store">App Store</a>
+        <a href="support.html" aria-current="page">Support</a>
+        <a href="privacy.html">Privacy</a>
+      </nav>
+    </div>
+    <p class="legal">Pager is not affiliated with xAI or Tailscale. Contact <a href="mailto:pager@marcadot.ca">pager@marcadot.ca</a>.</p>
+  </footer>
+</body>
+</html>

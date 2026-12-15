@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Support — Pager</title>
+  <meta name="description" content="Set up Pager, pair once, and fix a connection that will not open.">
+  <meta name="theme-color" content="#050508">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="frame" aria-hidden="true"></div>
+  <header class="wrap site-header">
+    <a class="brand" href="../index.html">
+      <svg viewBox="0 0 64 64" aria-hidden="true">
+        <rect x="3.5" y="3.5" width="57" height="57" rx="13" fill="#050508" stroke="#F4F1EA" stroke-width="2.2"/>
+        <text x="32" y="44" text-anchor="middle" fill="#F4F1EA" font-family="ui-serif, Georgia, serif" font-size="34" font-weight="500">P</text>
+      </svg>
+      <span class="wm">Pager</span>
+    </a>
+    <nav class="nav" aria-label="Site">
+      <a href="../support/" aria-current="page">Support</a>
+      <a href="../privacy/" >Privacy</a>
+    </nav>
+  </header>
+  <main id="main" class="wrap page">
+    <p class="kicker">Support</p>
+    <h1>Get Pager talking to your Mac</h1>
+    <p class="deck">Pager is a remote for the coding agent on your Mac. Set it up once, then it reconnects by itself.</p>
+    <h2>What you need</h2>
+    <ul class="trouble">
+      <li><strong>A Mac that stays awake</strong>Pager controls a coding agent that runs on your Mac. If the Mac sleeps, the phone has nothing to reach.</li>
+      <li><strong>The agent installed on the Mac</strong>Install the agent from its maker and sign in on the Mac. Pager does not replace that sign-in.</li>
+      <li><strong>A private network app on both devices</strong>Install the same private network (VPN) app on the Mac and on the iPhone, signed in to the same account, and leave it on. This is how the phone reaches the Mac without any server in between.</li>
+    </ul>
+    <h2>Pair once</h2>
+    <p>1. On the Mac, run the Pager setup script from the project (<code>scripts/bootstrap-mac.sh</code>). It writes a local pairing secret, starts the agent server and prints a pair page with a QR code.</p>
+    <p>2. On the iPhone, with the private network on, scan the QR in Pager or open the pair page. The secret is saved in the iPhone Keychain. You do not type it.</p>
+    <p>3. Start a session. Type, or hold the mic to dictate. Later launches reconnect by themselves.</p>
+    <h2>If it will not connect</h2>
+    <ul class="trouble">
+      <li><strong>Mac asleep</strong>Wake it. Plug it in and stop it sleeping if you plan to leave the room.</li>
+      <li><strong>Private network off</strong>Turn it on, on the Mac and the iPhone, with the same account.</li>
+      <li><strong>Agent server not running</strong>Run the setup script again on the Mac. Wait for it to print the pair page, then retry from the phone.</li>
+      <li><strong>Camera or microphone blocked</strong>Pager asks for the camera only to scan the pairing QR, and for the microphone only while you hold to talk. Turn either back on in iOS Settings, Pager.</li>
+      <li><strong>No notifications</strong>Allow notifications for Pager in iOS Settings. Notifications and Live Activities are created on the phone after it checks your Mac.</li>
+    </ul>
+    <h2>Forget a Mac</h2>
+    <p>In Pager, Settings, Forget this Mac. It deletes the pairing secret from the iPhone Keychain. To pair again, scan a new QR.</p>
+    <h2>Purchase</h2>
+    <p>Pager is a one-time purchase with no subscription and no in-app purchases. Refunds and Restore are handled by Apple through your Apple account.</p>
+    <h2>Contact</h2>
+    <p>Write to <a href="mailto:theprincesajjad@gmail.com">theprincesajjad@gmail.com</a>. Say which iPhone, which iOS version and what the app showed. Do not send your pairing secret.</p>
+  </main>
+  <footer class="wrap site-footer">
+    <div class="colophon">
+      <span>Pager / utility</span>
+      <nav aria-label="Footer">
+        <a href="../support/">Support</a>
+        <a href="../privacy/">Privacy</a>
+      </nav>
+    </div>
+    <p class="legal">Pager is not affiliated with the maker of the agent it controls or with any network service. Contact <a href="mailto:theprincesajjad@gmail.com">theprincesajjad@gmail.com</a>.</p>
+  </footer>
+</body>
+</html>

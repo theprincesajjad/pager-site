@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy — Pager</title>
+  <meta name="description" content="Pager has no backend, no account and no analytics. Traffic goes from your iPhone to your Mac.">
+  <meta name="theme-color" content="#050508">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="frame" aria-hidden="true"></div>
+  <header class="wrap site-header">
+    <a class="brand" href="../index.html">
+      <svg viewBox="0 0 64 64" aria-hidden="true">
+        <rect x="3.5" y="3.5" width="57" height="57" rx="13" fill="#050508" stroke="#F4F1EA" stroke-width="2.2"/>
+        <text x="32" y="44" text-anchor="middle" fill="#F4F1EA" font-family="ui-serif, Georgia, serif" font-size="34" font-weight="500">P</text>
+      </svg>
+      <span class="wm">Pager</span>
+    </a>
+    <nav class="nav" aria-label="Site">
+      <a href="../support/" >Support</a>
+      <a href="../privacy/" aria-current="page">Privacy</a>
+    </nav>
+  </header>
+  <main id="main" class="wrap page">
+    <p class="kicker">Policy · December 2026</p>
+    <h1>Privacy</h1>
+    <p class="deck">Pager is a client on your iPhone. There is no Pager backend, no account, and no analytics.</p>
+    <h2>Who holds what</h2>
+    <p>The developer runs no server for Pager and does not receive your prompts, files, voice, pairing secret or usage. There is no account, no advertising, no analytics and no tracking in the app, and no third-party SDK is built into it.</p>
+    <h2>Where your data goes</h2>
+    <p>After you pair, every request goes from your iPhone straight to your own Mac, over your private network (plain HTTP and WebSocket to the Mac&rsquo;s private address). That covers the prompts you type, the files you attach, the session list and transcripts, and recorded speech.</p>
+    <p>The agent running on your Mac may send your prompts and files to its own AI provider, under that provider&rsquo;s terms. Pager does not sit in the middle and keeps no copy outside your devices. The first time you send, Pager shows a notice that says this.</p>
+    <h2>What Pager keeps on your iPhone</h2>
+    <ul class="trouble">
+      <li><strong>Pairing secret</strong>In the iPhone Keychain. Forget this Mac deletes it.</li>
+      <li><strong>Settings and the Mac&rsquo;s address</strong>In the app&rsquo;s preferences.</li>
+      <li><strong>A cache of recent transcripts</strong>In the app&rsquo;s storage, so chats open fast.</li>
+      <li><strong>A short dictation history</strong>The last 40 dictations, in the app&rsquo;s preferences.</li>
+    </ul>
+    <p>Deleting the app removes all of it. Nothing here is shared with the developer.</p>
+    <h2>Camera, microphone and local network</h2>
+    <p>The camera is used only to scan the pairing QR. The microphone is used only while you hold to talk: the recording is a temporary file on the phone, it is sent to your Mac for transcription, and it is deleted afterwards. Pager does not use Apple&rsquo;s speech recognition service. The local network permission lets the phone reach your Mac. None of the three is used for advertising or identification.</p>
+    <h2>Notifications, Live Activities and background refresh</h2>
+    <p>Pager can tell you when a turn finishes. These notifications and Live Activities are created on the iPhone itself: Pager asks your Mac whether a turn has finished, and shows the result locally. No push service run by the developer is involved. The Apple Watch app shows the same sessions and sends dictated text through your iPhone.</p>
+    <h2>Links</h2>
+    <p>Links inside a transcript open in your browser only when you tap them. Pager does not load web content in the background.</p>
+    <h2>Purchase</h2>
+    <p>Apple handles the purchase under Apple&rsquo;s own privacy policy. Pager receives nothing about the buyer.</p>
+    <h2>Children</h2>
+    <p>Pager collects no personal data from anyone, including children.</p>
+    <h2>Changes</h2>
+    <p>If this changes, this page changes and the date below moves.</p>
+    <h2>Contact</h2>
+    <p><a href="mailto:theprincesajjad@gmail.com">theprincesajjad@gmail.com</a>.</p>
+    <p>Last updated: 15 December 2026.</p>
+  </main>
+  <footer class="wrap site-footer">
+    <div class="colophon">
+      <span>Pager / utility</span>
+      <nav aria-label="Footer">
+        <a href="../support/">Support</a>
+        <a href="../privacy/">Privacy</a>
+      </nav>
+    </div>
+    <p class="legal">Pager is not affiliated with the maker of the agent it controls or with any network service. Contact <a href="mailto:theprincesajjad@gmail.com">theprincesajjad@gmail.com</a>.</p>
+  </footer>
+</body>
+</html>
